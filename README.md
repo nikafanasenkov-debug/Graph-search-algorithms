@@ -51,19 +51,19 @@
 **Валидация на тривиальных сетках:**
 
 <p align="center">
-  <img src="images/trivial_test_1_line.png" alt="Прямая линия" width="400"/>
+  <img src="trivial_test_1_line.png" alt="Прямая линия" width="400"/>
   <br>
   <i>Рис. 1. Тестирование на линейной топологии (5х1). Единственный путь найден.</i>
 </p>
 
 <p align="center">
-  <img src="images/trivial_test_2_cycle.png" alt="Граф с циклом" width="350"/>
+  <img src="trivial_test_2_cycle.png" alt="Граф с циклом" width="350"/>
   <br>
   <i>Рис. 2. Тестирование обхода цикла в сетке 3х3. Зацикливания не произошло.</i>
 </p>
 
 <p align="center">
-  <img src="images/trivial_test_3_wall.png" alt="Цель окружена стеной" width="350"/>
+  <img src="trivial_test_3_wall.png" alt="Цель окружена стеной" width="350"/>
   <br>
   <i>Рис. 3. Тестирование ситуации отсутствия пути (цель изолирована стеной). Корректный возврат None.</i>
 </p>
@@ -92,7 +92,7 @@
 Проведено 12 серий экспериментов на сетках $10 \times 10$, $20 \times 20$, $30 \times 30$ с плотностью препятствий $p \in \{0.1, 0.2, 0.3, 0.4\}$.
 
 <p align="center">
-  <img src="images/comparison_plot.png" alt="Графики масштабируемости" width="800"/>
+  <img src="comparison_plot.png" alt="Графики масштабируемости" width="800"/>
   <br>
   <i>Рис. 4. Влияние плотности препятствий p (слева) и масштабирование по размеру сетки N (справа)</i>
 </p>
@@ -105,7 +105,7 @@
 Пространственная картина поиска в лабиринте $20 \times 20$ ($p=0.2$, `seed=50`).
 
 <p align="center">
-  <img src="images/maze_visualization.png" alt="Визуализация BFS и DFS" width="800"/>
+  <img src="maze_visualization.png" alt="Визуализация BFS и DFS" width="800"/>
   <br>
   <i>Рис. 5. Сравнение паттернов обхода: «волна» BFS (слева) против «узкого блуждания» DFS (справа)</i>
 </p>
